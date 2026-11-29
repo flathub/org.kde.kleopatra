@@ -179,24 +179,6 @@
             ]
         },
         {
-            "name": "kmime",
-            "buildsystem": "cmake-ninja",
-            "sources": [
-                {
-                    "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.04.2/src/kmime-26.04.2.tar.xz",
-                    "sha256": "7473522f42d84684cd71fe7549cc668a1fcfd91716a72860dc9bcbaa8569ed6d",
-                    "x-checker-data": {
-                        "is-important": true,
-                        "type": "anitya",
-                        "project-id": 8763,
-                        "stable-only": true,
-                        "url-template": "https://download.kde.org/stable/release-service/$version/src/kmime-$version.tar.xz"
-                    }
-                }
-            ]
-        },
-        {
             "name": "kmbox",
             "config-opts": [
                 "-DBUILD_TESTING=OFF",
