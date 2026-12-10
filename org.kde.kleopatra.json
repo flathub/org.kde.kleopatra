@@ -127,8 +127,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/ktextaddons/ktextaddons-2.2.0.tar.xz",
-                    "sha256": "26b78fab82ce76fa19d8d2a47757631d21dcaddb6814442b6dd2853e65cd5a81",
+                    "url": "https://download.kde.org/stable/ktextaddons/ktextaddons-2.3.0.tar.xz",
+                    "sha256": "dba60c5872e6b3197b4e3427ca952e9af7d0717ff6503ac52c2a7562ff62bc34",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 351168,
@@ -148,8 +148,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kpimtextedit-26.08.3.tar.xz",
-                    "sha256": "0f474f93104c42eecdb04794f5539b77ea818a25719338bc81a9cd59fe069fc7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kpimtextedit-26.12.0.tar.xz",
+                    "sha256": "9d8f87845b54c5006d4542e7f8fdac22f20a8c258e1d558a90160f4400dea2e1",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -166,8 +166,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkleo-26.08.3.tar.xz",
-                    "sha256": "cd95679340af60bdbba0139c039dca4b5a334c03180dbaf7ba520e3d514cb7a7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkleo-26.12.0.tar.xz",
+                    "sha256": "4d850c74dfe291a994deaabcbd81d6f77dda3611e414f83d4b20631b1720fea2",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -188,8 +188,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kmbox-26.08.3.tar.xz",
-                    "sha256": "b897e2c360b2b2e0d34ab196cef4c9e840920e6001df73538fa05407c4270bad",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kmbox-26.12.0.tar.xz",
+                    "sha256": "662d03e2b2cd4bd4a429adacc9991d36c3b29c7480c6b8fcb82001fec00f7d0e",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -206,8 +206,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/mimetreeparser-26.08.3.tar.xz",
-                    "sha256": "dc98b618ee66ba38a519be421793a752bae1252acfce9e0389e7d0668a9fa13d",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/mimetreeparser-26.12.0.tar.xz",
+                    "sha256": "7b56c1fd94d6261ada7af3911ebe0b82ef416f0ee6376d78441c4315ed500c54",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -244,8 +244,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kleopatra-26.08.3.tar.xz",
-                    "sha256": "6900d058f29fb395ea6e637f8d60557036bdad7e3dc387b39a80bfeab9ac38b4",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kleopatra-26.12.0.tar.xz",
+                    "sha256": "cbfed0c4b9bdbb3751a5449f61ef16c72f69a2718f6a427e3d4fa62de87ac405",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
